@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dilaton_reentrancy_blocked
+#print axioms dilaton_underpaid_rejected
+#print axioms dilaton_zero_owner_rejected
+#print axioms dilaton_mint_preserves_cap
+#print axioms dilaton_mint_conserves_supply_diff
+end LeanVerify
